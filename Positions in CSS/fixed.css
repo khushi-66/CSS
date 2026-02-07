@@ -1,0 +1,28 @@
+ h1{
+      background-color: rgb(88, 156, 124);
+      border: 2px solid black;;
+      border-radius:5px;
+      position : fixed ;
+      bottom:0px;
+      left:0px;
+      /* top:0px;
+      right:0px; */
+      z-index:10;
+          
+
+}
+h3{
+    background-color: rgb(191, 209, 209);
+    border-radius:5px;
+    border:2px solid black;
+
+}
+.container{
+    background-color:rgb(224, 194, 185);
+    
+    
+    
+}
+body{ content:"";
+    background-color: rgb(224, 194, 183);
+}

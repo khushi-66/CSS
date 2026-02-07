@@ -1,0 +1,18 @@
+h1{
+    background-color: rgba(223, 173, 173, 0.767);
+    text-align: center;
+    border-radius: 2px;
+    border: 3px solid black;
+    padding :50px;
+    margin-bottom:300px; /*priority this margin big */
+
+}
+p{
+    background-color: rgba(190, 132, 152, 0.575);
+    font-size: 18px;
+    text-align: center;
+    border-radius: 2px;
+    border: 3px solid black;
+padding:50px;
+margin-top: 60px;;
+}

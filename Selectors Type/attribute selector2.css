@@ -1,0 +1,56 @@
+body{
+    background-color:antiquewhite;
+    align:center;
+    border-radius: 3px ;
+    border: 3px solid black;
+    padding :10px;
+    margin:10px;
+}
+h1{
+   background-color: rgba(179, 148, 130, 0.842);
+    margin:10px;
+    text-align:center;
+    border-radius: 3px;
+    border: 3px solid black;
+    padding :10px;
+    margin-left:400px;
+    margin-right:400px;
+    
+}
+form{
+    align:center;
+    text-align:center;
+    
+}
+input[type="submit"]{
+    padding: 20px;
+    font-size:large;
+     background-color: rgba(179, 148, 130, 0.842);
+}
+textarea{
+    background-color: rgba(241, 202, 186, 0.76);
+}
+input{
+    background-color: rgba(241, 202, 186, 0.76);
+}
+option{
+    background-color: rgba(241, 202, 186, 0.76);
+}
+select{
+    background-color: rgba(241, 202, 186, 0.76);
+}
+
+label{
+ background-color: rgba(241, 202, 186, 0.76);
+}
+a{
+    color:rgb(35, 78, 62);
+    font-size:large;
+    font-weight:900;
+}
+
+
+input[type="file"]{
+    display:none;
+    background-color: royalblue;
+}

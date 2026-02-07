@@ -1,0 +1,21 @@
+body{
+padding:0;
+margin:0;
+}
+.container{
+    max-width:1440px;
+    border:2px solid red;
+    margin:auto;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px;
+    gap:10px;
+    grid-auto-rows:100px 100px;
+
+}
+.item{
+background-color: #9ebb9d;;
+color:#fff;
+padding:10px;
+border:2px solid black;
+}

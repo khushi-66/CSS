@@ -1,0 +1,25 @@
+body{
+padding:0;
+margin:0;
+box-sizing:border-box;
+}
+.container{
+    max-width:1440px;
+    height:600px;
+    border:7px solid red;
+    margin: 100px auto;
+    display:grid;
+    grid-auto-rows:100px;
+  
+    grid-template-columns: repeat(3,150px);
+    gap:10px;
+     
+    /* align-content: center; */
+     align-content:space-evenly;
+}
+.item{
+background-color: #9ebb9d;;
+color:#fff;
+padding:10px;
+border:2px solid black;
+} 

@@ -1,0 +1,16 @@
+.box{
+     width:100px;
+     height:100px;
+     background: rgb(159, 204, 219);
+        margin:100px auto;
+        font-size: 1.5rem;
+        transition:transform 1s ease-in-out;
+       
+      }
+
+.box:hover{
+  
+/* transform:skewX(20deg);
+transform:skewY(10deg); */
+transform:skew(10deg,10deg); 
+}

@@ -1,0 +1,13 @@
+h1{
+    background-color: thistle;
+    text-decoration: underline;
+
+}
+img{
+    width: 1000px;
+    height: 600px;
+    border-radius: 2%;
+    border: 3px solid black;
+    margin:60px;
+    padding :2px;
+}

@@ -1,0 +1,10 @@
+header{
+    background-color: aliceblue;
+}
+*{
+    color: darkblue;
+}
+section.myarticle>h2{
+     background-color: cadetblue;
+     color: black;
+}

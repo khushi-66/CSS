@@ -1,0 +1,46 @@
+.box{
+    width:50px;
+    height:50px;
+    background:rgb(82, 141, 82);
+    border-radius: 50%;
+    /* animation-name:move-around;
+    animation-duration: 2s;
+    animation-delay: 3s;
+    animation-iteration-count: infinite;
+    animation-fill-mode:forwards; */
+    position:relative;
+    /* animation-timing-function:ease-in; */
+    animation:move-around 5s forwards 2s infinite ease-in;
+    
+    
+}
+@keyframes move-around{
+   0%{
+   top:0;
+   left:0;
+   background: lightblue;
+   }
+   12%{
+  top:0;
+  left:300px;
+   background: rgb(206, 167, 203);
+   }
+   50%{
+ top:300px;
+  left:300px;
+   background: rgb(224, 230, 173);
+   }
+   75%{
+ top:300px;
+  left:0;
+   background: rgb(207, 174, 137);
+   }
+   100%{
+ top:0;
+  left:0;
+   background: rgb(179, 126, 110);
+   }
+
+
+}
+

@@ -1,0 +1,17 @@
+.box{
+     width:100px;
+     height:100px;
+     background: lightblue;
+ /* transition-property: background;
+ transition-duration: 500ms;
+ transition-timing-function: ease-in; */
+  /* transition:background 500ms ease-in,
+  width 500ms ease-in-out,
+  height 2s ease-in-out  ;  */
+  transition:all 1s ease-in;
+}
+.box:hover{
+  background:rgb(190, 156, 116);
+  width:200px;
+  height:200px;
+}

@@ -1,0 +1,39 @@
+.box-wrapper{
+    border:2px solid black;
+    height:900px;
+     display:flex; 
+     justify-content: space-around;
+    /* /* justify-content:flex-start ; */
+     /* justify-content:flex-end ; */
+     /* justify-content:center ; */
+/* justify-content:space-between; */
+flex-direction: row;
+}
+/* .box{
+    width:300px;
+}  */
+
+.box-1{
+    
+    background-color: cadetblue;
+    
+}
+.box-2{
+    
+    background-color: rgb(151, 118, 126);
+    
+}
+.box-3{
+    background-color: rgb(175, 139, 157);
+    
+}
+.box-4{
+    
+    background-color: rgb(168, 155, 120);
+    
+}
+.box-5{
+    
+    background-color: rgb(161, 182, 152);
+    
+}

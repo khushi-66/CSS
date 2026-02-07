@@ -1,0 +1,13 @@
+div{
+    width :800px;
+    border: 5px solid black;
+    background-color: rgb(204, 220, 235);
+}
+p.A{
+    width:50%;/*400px*/
+
+}
+p.B{
+    width:50vmin;/*256px*/
+    
+}

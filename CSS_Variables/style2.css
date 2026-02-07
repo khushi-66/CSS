@@ -1,0 +1,16 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+
+    
+    color:var(--primary);
+    
+}
+:root{
+
+    /* css variable */
+    -primary:hsl(218,20%,25%); /* not allowed */
+    --primary:hsl(0, 100%, 50%);/* allowed*/
+}

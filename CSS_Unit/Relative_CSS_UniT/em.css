@@ -1,0 +1,18 @@
+html{
+   font-size:11px;
+   border: 10px solid black;
+   margin:20px;
+   padding:13px;
+}
+div{
+   font-size:12px;
+   border: 11px solid rgb(52, 185, 39);
+   margin:21px;
+   padding:14px; 
+}
+p.class1{
+    font-size:2em;  /* 12x2=24px  */
+    border:3em solid rgb(51, 73, 145); /*24x3=72*/
+    margin:4em; /*24x4=96px*/
+    padding:5em    /*24x5=120*/
+}

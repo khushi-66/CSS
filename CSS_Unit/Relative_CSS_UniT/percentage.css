@@ -1,0 +1,24 @@
+div{
+  font-size:20px;
+  border: 20px solid rgb(63, 89, 161);
+  border-radius:5px;
+  width:10px;
+  display:block;
+  padding: 4px;
+  
+  margin:90px;
+}
+
+p{
+    background-color: rgb(194, 171, 163);
+  border: 25% solid rgb(28, 24, 66);
+  border-radius:50%;
+  width:50%;/*50px*/
+  font-size:200%;/*40px*/
+  text-align: center;
+  margin:25%;/*25px*/
+  padding:8%;/*8px*/
+  
+  display:block;
+
+}

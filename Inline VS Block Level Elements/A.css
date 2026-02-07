@@ -1,0 +1,23 @@
+a{
+    border:3px solid black;
+    border-radius: 10px;
+    width : 700px;
+    height:auto;
+    display: block;
+    margin:5px auto;
+   padding: 10px auto;
+}
+h1{
+    text-align: center;
+    text-transform: calc(1em + 1vw);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    color: rgba(73, 43, 43, 0.877);
+    background-color: rgb(179, 179, 179);
+    border: 2px solid black;
+    border-radius: 10px;
+
+}
+body{
+    background-image: url('https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg');
+}

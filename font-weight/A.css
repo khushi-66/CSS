@@ -1,0 +1,26 @@
+h1{
+    background-color: rgba(124, 81, 81, 0.644);
+     text-align: center ;
+     }
+body{
+    background-color: antiquewhite;
+    border:3px  solid black;
+    border-radius:3px;
+    padding-top:0;
+    margin-top:50px;
+    box-shadow: grey;
+}
+p{
+    font-size: larger;
+    font-family: serif;
+}
+
+p.A{
+    font-weight: 100;
+}
+p.B{
+    font-weight:500
+}
+p.C{
+    font-weight:900 ;
+}

@@ -1,0 +1,53 @@
+ .fav{
+    border :3px solid black;
+    box-sizing: border-box;
+    background-color:rgb(230, 235, 231);
+    border-radius: 5px;
+    
+ }
+
+.A{
+     width:25%;
+     float:left;
+     
+background-color:rgb(201, 187, 169);
+}
+.B{
+    width:25%;
+    float:left;
+
+    background-color:rgb(201, 187, 169);
+}
+.C{
+     width:25%;
+     float:left;
+    
+background-color:rgb(201, 187, 169);
+}
+.D{
+    width:25%;
+    float:left;
+    
+    background-color:rgb(201, 187, 169);
+}
+/* .music{
+border-radius:5px;
+    border:3px solid black;
+    clear:left;
+    margin-top:1px;
+    background-color: rgb(162, 192, 161);
+} */
+.fav::after{
+    display:block;
+    clear:both;
+    content:"";
+    
+}
+h1{
+    text-align: center;
+}
+.music{
+    border: 2px solid black;
+    border-radius: 6px;;
+    background-color:rgb(201, 174, 170);
+}

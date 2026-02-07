@@ -1,0 +1,21 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root{
+
+    /* css variable */
+    /* 
+   # HSL.........hue saturation light
+    hue  : whitch color in colorwheel
+    saturaion  : percentage of contribution that color
+    light  : lightness of color 
+    */
+    --primary:hsl(0, 100%, 50%);/* allowed*/
+}
+
+h2{
+ color:var(--primary);
+    
+}
+

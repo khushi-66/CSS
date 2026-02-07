@@ -1,0 +1,11 @@
+h1{
+text-align:center;
+border: 5px dotted black;
+padding:100px;
+margin: 100px;
+border-width: 5px;
+background-color: rgba(48, 7, 7, 0.685);
+}
+body{
+    background-color: antiquewhite;
+}

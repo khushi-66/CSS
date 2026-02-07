@@ -1,0 +1,38 @@
+/* class selector */
+h2class{
+background-color: aqua;
+}
+.h1klass{
+background-color: cadetblue;
+}
+
+/*id selector */
+#id1{
+    background-color: rgba(157, 240, 175, 0.671);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+text-decoration: dotted;
+}
+
+
+/* element selector */
+h1{
+    background-color: darkolivegreen;
+}
+
+#id2{
+    background-color: #c3dac9c2;
+    border: solid black;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30PX;
+
+}
+body{
+    text-align: center;
+    background-color: rgba(192, 127, 127, 0.788);
+}
+/* .h2class{
+background-color: aqua;
+} */

@@ -1,0 +1,14 @@
+.A{
+  color: rgb(124, 66, 84);
+}
+
+.A{
+      color: darkgreen;    /*         <------ID Selectors  */
+}
+.C{
+    /* color: rgb(124, 66, 84);  Not Ok */
+  background-color: antiquewhite;       /* <--------class selector */
+}
+.B{
+  color: rgb(124, 66, 84);
+}

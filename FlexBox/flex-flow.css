@@ -1,0 +1,39 @@
+.box-wrapper{
+    border:6px solid black;
+    height:400px;
+     display:flex; 
+    /* flex-wrap: wrap;
+    flex-direction:column; */
+    flex-flow:row wrap;
+     align-items:flex-start;
+     align-content: space-between; 
+    justify-content: space-evenly;;
+}
+.box{
+    width:400px;
+} 
+
+.box-1{
+    
+    background-color: cadetblue;
+    
+}
+.box-2{
+    
+    background-color: rgb(183, 192, 241);
+    
+}
+.box-3{
+    background-color: rgb(175, 139, 157);
+    
+}
+.box-4{
+    
+    background-color: rgb(168, 155, 120);
+    
+}
+.box-5{
+    
+    background-color: rgb(161, 182, 152);
+    
+}

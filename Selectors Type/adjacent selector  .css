@@ -1,0 +1,10 @@
+header{
+    background-color: aliceblue;
+}
+*{
+    color: darkblue;
+}
+h2+p {
+     background-color:antiquewhite;
+     color:#ff0000;
+}

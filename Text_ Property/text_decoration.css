@@ -1,0 +1,13 @@
+p {
+  background-color: antiquewhite;
+    color:black;
+}
+p#A{
+    text-decoration: underline wavy rgb(69, 64, 110);
+}
+p#B{
+    text-decoration: line-through rgba(111, 112, 168, 0.295);
+}
+p#C{
+    text-decoration:  underline  wavy  rgb(92, 201, 115);
+}

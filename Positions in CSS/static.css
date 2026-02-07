@@ -1,0 +1,29 @@
+ h1{
+      background-color: antiquewhite;
+      border: 2px solid black;;
+      border-radius:5px;
+      position : absolute  ;
+      /* position :static;by default */
+          top:200px;
+
+}
+h3{
+    background-color: rgb(191, 209, 209);
+    border-radius:5px;
+    border:2px solid black;
+    position:sticky;
+    top:0px;
+
+}
+.container{
+    background-color:rgb(216, 170, 155);
+    border-radius: 5px;
+    border:2px solid black;
+    
+}
+ .box{
+    background-color: rgb(143, 172, 172);
+}
+p.A{
+    background-color: rgb(176, 216, 203);
+}

@@ -1,0 +1,54 @@
+a{
+    color: darkslategray;
+}
+a[href^="https"]{
+    background-color: cornflowerblue;
+}
+a[href$= ".html"]{
+    background-color: palevioletred;
+}
+input[type="password"]{
+    background-color: aquamarine;
+}
+input[type="radio"]{
+    background-color:rgb(red, green, rgb(0, 174, 255)) ;
+}
+input[type="file"]{
+    background-color: rgb(150, 127, 255);
+}
+input[type="email"]{
+    background-color: rgb(33, 121, 91);
+}
+textarea{
+    background-color: antiquewhite;
+}
+input[type="color"]{
+    background-color: rgb(127, 157, 255);
+}
+input[type="text"]{
+    background-color: rgb(70, 87, 81);
+}
+input[type="Address"]{
+    background-color: rgb(255, 153, 127);
+}
+:required{
+    background-color: antiquewhite;
+}
+placeholder{
+    background-color: antiquewhite;
+}
+input{
+    background-color: antiquewhite;
+}
+input[value="Log in"]{
+    background-color: blue;
+}
+input[name="gender"]{
+    background-color: cornflowerblue;
+}
+#male{
+    background-color: crimson;
+}
+label{
+    background-color: rgb(57, 148, 151);
+}

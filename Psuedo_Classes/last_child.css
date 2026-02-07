@@ -1,0 +1,15 @@
+header {
+    border-radius: 5px;
+    border:3px solid black;
+    margin :auto;
+    padding:auto;
+}
+div {
+    border-radius: 5px;
+    border:3px solid black;
+    margin :auto;
+    padding:auto;
+}
+p:last-child{
+    background-color: rgb(151, 184, 197);
+}

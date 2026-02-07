@@ -1,0 +1,29 @@
+.box-wrapper{
+    border:2px solid black;
+     display:flex; 
+}
+.box-1{
+    width:20%;
+    background-color: cadetblue;
+    
+}
+.box-2{
+    width:20%;
+    background-color: rgb(95, 160, 95);
+    
+}
+.box-3{
+    width:20%;
+    background-color: rgb(175, 139, 157);
+    
+}
+.box-4{
+    width:20%;
+    background-color: rgb(168, 155, 120);
+    
+}
+.box-5{
+    width:20%;
+    background-color: rgb(161, 182, 152);
+    
+}

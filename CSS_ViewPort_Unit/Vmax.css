@@ -1,0 +1,13 @@
+div{
+    height :800px;
+    border: 5px solid black;
+    background-color: rgb(204, 220, 235);
+}
+p.A{
+    height:30%;/*240px*/
+
+}
+p.B{
+    height:30vmax;/*230.391px*/
+    
+}

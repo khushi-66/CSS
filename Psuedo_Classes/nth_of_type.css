@@ -1,0 +1,15 @@
+header {
+    border-radius: 5px;
+    border:3px solid black;
+    margin :auto;
+    padding:auto;
+}
+div {
+    border-radius: 5px;
+    border:3px solid black;
+    margin :auto;
+    padding:auto;
+}
+p:nth-of-type(2n){
+    background-color: hsla(138, 30%, 51%, 0.979);
+}

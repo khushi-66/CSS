@@ -1,0 +1,12 @@
+html{
+   font-size:11px;
+   border: 10px solid black;
+   margin:20px;
+   padding:13px;
+}
+p.class1{
+    font-size:2rem;  /*22px  */
+    border:2rem solid black; /*22*/
+    margin:2rem; /*22px*/
+    padding:3rem    /*33*/
+}

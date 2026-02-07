@@ -1,0 +1,16 @@
+.box{
+     width:100px;
+     height:100px;
+     background: rgb(159, 204, 219);
+        margin:100px auto;
+        font-size: 1.5rem;
+        transition:transform 1s ease-in-out;
+        }
+
+.box:hover{
+   /* transform:translate(50px); */
+/* transform:translateX(100px);
+transform:translateY(100px); */
+transform:translate(100px,50px);
+
+}
